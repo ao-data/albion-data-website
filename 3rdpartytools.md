@@ -17,6 +17,7 @@ options for you based on current prices.
 - [Albionix Tools](https://albionix.app/) is a calculator for Transporting Item profitability and some market analysis. Maintained by Discord User Kytavian#4406.
 - [Albion Online Tools](https://albiononlinetools.com/) is a site with a bunch of tools for Albion Online users. Maintained by Discord User legita.
 - [Albion Online Grind](https://albiononlinegrind.com/) offers a multifaceted toolkit that empowers you to manage islands efficiently, organise your stored items seamlessly, create visual Avalonian road maps, stay on top of important timers, calculate item enchantments with ease, and maximise farming profits. And much more. Maintained by Discord User ummahusla.
+- [Albion Profit HUB](https://albion-profit-hub.eu/) is set of calculators for various crafting areas (Cooking, Crafting, Alchemy) and also Flipping using AO Data Project APIs. All calculations are fully automated with possibility to override values. Continuously extending features. Maintained by Discord User SusanooFG.
 
 
 # Sites / Projects not related to AODP
