@@ -18,6 +18,7 @@ options for you based on current prices.
 - [Albion Online Tools](https://albiononlinetools.com/) is a site with a bunch of tools for Albion Online users. Maintained by Discord User legita.
 - [Albion Online Grind](https://albiononlinegrind.com/) offers a multifaceted toolkit that empowers you to manage islands efficiently, organise your stored items seamlessly, create visual Avalonian road maps, stay on top of important timers, calculate item enchantments with ease, and maximise farming profits. And much more. Maintained by Discord User ummahusla.
 
+- [Albion Codex](https://albioncodex.com) is a free spec-aware toolkit for Albion Online covering crafting profit calculators, refining, build planning, destiny board tracking, island management, market browsing, and transport routing. All calculators use your actual Destiny Board masteries and specializations rather than generic tier formulas. Works on Xbox browser, PC, and mobile. Brought to you by therash.
 
 # Sites / Projects not related to AODP
 
